@@ -21,7 +21,7 @@
    Body
 ========================= */
 body {
-    background-image: url(img/fundo.png);
+    background-image: url(../assets/img/fundo.png);
     background-size: cover;
     background-position: center;
     width: 100%;
