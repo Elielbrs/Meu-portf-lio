@@ -1,0 +1,208 @@
+/* =========================
+   Reset e variáveis globais
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+:root {
+    --bg-dark: #0f172a;
+    --nav-bg: rgb(20, 24, 82);
+    --accent: #38bdf8;
+    --highlight: #ffa500;
+    --text-light: rgb(240, 240, 255);
+    --text-muted: #9b9b9b;
+}
+
+/* =========================
+   Body
+========================= */
+body {
+    background-image: url(img/fundo.png);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 100vh;
+    color: var(--text-light);
+}
+
+/* =========================
+   Barra de navegação
+========================= */
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 8vh;
+    padding: 15px;
+    background-color: var(--nav-bg);
+    border-bottom: 4px solid var(--highlight);
+    color: var(--text-light);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.nav-bar nav {
+    font-size: 1.2rem;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: var(--text-light);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.nav-bar a:hover {
+    text-decoration: underline;
+    transform: scale(1.1);
+    color: var(--accent);
+}
+
+.nav-bar img {
+    max-height: 100px;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.nav-bar img:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   Main / Hero Section
+========================= */
+main {
+    width: 100%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+}
+
+#inicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+#inicio .description {
+    text-align: left;
+    max-width: 500px;
+}
+
+#inicio .description h1 {
+    color: var(--highlight);
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+#inicio .intro {
+    color: var(--text-muted);
+    display: flex;
+}
+
+#inicio .nome {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--text-light);
+}
+
+#inicio .funcao {
+    color: aqua;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Avatar */
+#inicio .avatar img {
+    width: 200px;
+    border-radius: 12px;
+    border: 3px solid var(--accent);
+    transition: transform 0.3s ease;
+}
+
+#inicio .avatar img:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   Botões de ação
+========================= */
+.actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+}
+
+.actions .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.actions .btn:hover {
+    transform: scale(1.1);
+    text-decoration: underline;
+}
+
+.actions .cv {
+    color: #fff;
+    border: 2px solid var(--accent);
+}
+
+.actions .git {
+    color: var(--text-muted);
+    border: 2px solid var(--text-muted);
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+    width: 100%;
+    padding: 20px;
+    background-color: var(--nav-bg);
+    text-align: center;
+    color: var(--text-light);
+    border-top: 2px solid var(--highlight);
+}
+
+/* =========================
+   Responsividade
+========================= */
+@media (max-width: 768px) {
+    #inicio {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .avatar img {
+        width: 150px;
+        margin-top: 20px;
+    }
+
+    .actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-bar nav {
+        font-size: 1rem;
+    }
+}
