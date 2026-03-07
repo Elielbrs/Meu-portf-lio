@@ -1,6 +1,4 @@
-/* =========================
-   Reset e variáveis globais
-========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -27,6 +25,7 @@ body {
     width: 100%;
     min-height: 100vh;
     color: var(--text-light);
+    padding-top: 8vh; 
 }
 
 /* =========================
@@ -83,9 +82,10 @@ body {
 ========================= */
 main {
     width: 100%;
-    margin: 20px auto;
+    margin: 0 auto;
     display: flex;
     justify-content: center;
+    flex-direction: column;
 }
 
 #inicio {
@@ -126,7 +126,6 @@ main {
     margin-top: 10px;
 }
 
-/* Avatar */
 #inicio .avatar img {
     width: 200px;
     border-radius: 12px;
@@ -172,8 +171,59 @@ main {
 }
 
 /* =========================
-   Footer
+   Seção Sobre
 ========================= */
+#sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 20px;
+    margin: 60px auto;
+    max-width: 1000px;
+    border: 2px solid var(--accent);
+    border-radius: 20px;
+    animation: fadeInUp 1s ease;
+}
+
+#sobre .icons-img img {
+    width: 500px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* sombra suavizada */
+}
+
+#sobre .sobre-texto {
+    text-align: left;
+    max-width: 500px;
+}
+
+.titulo-sobre {
+    color: var(--highlight);
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#sobre p {
+    margin: 15px auto;
+}
+
+#sobre ul {
+    margin-bottom: 15px;
+}
+
+#sobre .social-links a {
+    margin-right: 15px;
+    font-size: 1.5rem;
+    color: var(--accent);
+    transition: all 0.3s ease;
+}
+
+#sobre .social-links a:hover {
+    color: var(--highlight);
+    transform: scale(1.2);
+}
+
+
 footer {
     width: 100%;
     padding: 20px;
@@ -184,7 +234,7 @@ footer {
 }
 
 /* =========================
-   Responsividade
+    Responsividade
 ========================= */
 @media (max-width: 768px) {
     #inicio {
@@ -192,7 +242,7 @@ footer {
         text-align: center;
     }
 
-    .avatar img {
+    #inicio .avatar img {
         width: 150px;
         margin-top: 20px;
     }
@@ -205,4 +255,24 @@ footer {
     .nav-bar nav {
         font-size: 1rem;
     }
+
+    #sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #sobre .sobre-texto {
+        max-width: 90%;
+    }
+
+    #sobre .icons-img img {
+        width: 400px;
+        margin-top: 20px;
+    }
+}
+
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
 }
