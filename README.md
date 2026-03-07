@@ -16,11 +16,7 @@ Algumas páginas e funcionalidades podem não estar completas e poderão sofrer 
 ## 🛠️ Tecnologias utilizadas
 - HTML5 / CSS3  
 - JavaScript  
-- (Adicionar frameworks ou bibliotecas utilizadas, como React, Next.js, Tailwind, etc.)  
 
-## 🚀 Como visualizar
-O site pode ser acessado diretamente em:  
-👉 *(adicione aqui o link do GitHub Pages ou domínio próprio quando estiver publicado)*  
 
 ## 📂 Estrutura do projeto
 - `/src` → código-fonte principal  
@@ -29,5 +25,6 @@ O site pode ser acessado diretamente em:
 
 ## 📬 Contato
 Para mais informações ou oportunidades, entre em contato:  
-- **Email**: seu-email@exemplo.com  
-- **LinkedIn**: [seu perfil](https://linkedin.com/in/seu-perfil)
+- **Email**: eliel.silvaa4@gmail.com 
+- **LinkedIn**: [Eliel Silva](https://linkedin.com/in/dev-eliel-silva)
+
