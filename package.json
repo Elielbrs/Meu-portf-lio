@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-eliel",
+  "version": "1.0.0",
+  "description": "Portfólio pessoal de Eliel Jonathan - Web Developer",
+  "main": "src/pages/index.html",
+  "scripts": {
+    "dev": "npx http-server src",
+    "start": "npx http-server src"
+  },
+  "keywords": [
+    "portfolio",
+    "web developer",
+    "frontend"
+  ],
+  "author": "Eliel Jonathan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Elielbrs/portfolio"
+  }
+}
