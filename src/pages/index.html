@@ -6,7 +6,7 @@
     <title>Portfólio // Eliel Silva</title>
     <link rel="icon" href="../../assets/images/logo.png" type="image/png">
     <link rel="stylesheet" href="../styles/style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
@@ -17,7 +17,6 @@
             </a>
             <nav class="menu">
                 <a href="#sobre">Sobre</a>
-                <a href="#habilidades">Habilidades</a>
                 <a href="#projetos">Projetos</a>
                 <a href="#contatos">Contatos</a>
             </nav>
@@ -31,9 +30,9 @@
                 <img src="../../assets/images/avatar.png" alt="Avatar pixel art de Eliel Jonathan">
             </div>
             <div class="description">
-                <h1><span class="destaque">Olá amigos</span></h1>
+                <h1><span class="destaque">Olá</span></h1>
                 <p><span class="intro">Me chamo</span> <span class="nome">Eliel Jonathan</span></p>
-                <p><span class="funcao">Web Developer</span></p>
+                <p><span class="funcao">Dev iniciante Fullstack</span></p>
                 <div class="actions">
                     <a href="../../public/docs/Curriculo-Eliel.pdf" class="btn cv" download>Download CV</a>
                     <a href="https://github.com/Elielbrs" class="btn git" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -49,19 +48,31 @@
                     Gosto de colocar a mão na massa, aprender coisas novas e transformar ideias em projetos reais.
                 </p>
                 <ul>
-                    <li>💻 Desenvolvimento Front-End</li>
-                    <li>⚙️ Back-End e APIs</li>
-                    <li>🚀 Resolução de Problemas</li>
+                    <li><i class="fas fa-code"></i> Desenvolvimento Front-End
+                        <div class="tech-icons">
+                            <i class="fab fa-html5"></i>
+                            <i class="fab fa-css3-alt"></i>
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                    </li>
+                    <li><i class="fas fa-cog"></i> Back-End e APIs
+                        <div class="tech-icons backend-icons">
+                            <i class="fab fa-node-js"></i>
+                            <i class="fab fa-python"></i>
+                            <i class="fas fa-database"></i>
+                        </div>
+                    </li>
+                    <li><i class="fas fa-rocket"></i> Resolução de Problemas</li>
                 </ul>
                 <div class="social-links">
                     <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" aria-label="LinkedIn">
-                        <i class="bi bi-linkedin"></i>
+                        <i class="fab fa-linkedin-in"></i>
                     </a>
                     <a href="https://github.com/Elielbrs" target="_blank" aria-label="GitHub">
-                        <i class="bi bi-github"></i>
+                        <i class="fab fa-github"></i>
                     </a>
                     <a href="mailto:eliel.silvaa4@gmail.com" target="_blank" aria-label="Email">
-                        <i class="bi bi-envelope-fill"></i>
+                        <i class="fas fa-envelope"></i>
                     </a>
                 </div>
             </div>
@@ -69,10 +80,45 @@
                 <img src="../../assets/images/Ícones.png" alt="Ícones de tecnologia">
             </div>
         </section>
+
+        <section id="projetos">
+            <h2 class="titulo-sobre">Projetos</h2>
+            <p>Futuros projetos aqui....</p>
+        </section>
     </main>
 
-    <footer>
-        <p>© 2026 Eliel - Todos os direitos reservados</p>
+    <footer id="contatos">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Eliel Jonathan</h3>
+                <p>Dev Fullstack | Estudante de ADS</p>
+            </div>
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <div class="footer-social">
+                    <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Elielbrs" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:eliel.silvaa4@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Eliel Jonathan. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
     <script src="../scripts/script.js"></script>
