@@ -28,6 +28,7 @@ body {
     padding-top: 8vh; 
 }
 
+
 /* =========================
    Barra de navegação
 ========================= */
@@ -86,7 +87,6 @@ main {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    animation: scroll 20s linear infinite;
 }
 
 #inicio {
@@ -98,6 +98,7 @@ main {
     margin: 40px auto;
     max-width: 1000px;
     height: 80vh;
+    animation: fadeInUp 1s ease;
 }
 
 #inicio .description {
@@ -458,4 +459,4 @@ footer {
     to { opacity: 1; transform: translateY(0); }
 }
 
-@key
+
