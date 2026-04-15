@@ -9,11 +9,27 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-container">
+            <div class="game-loader">
+                <div class="loader-bar"></div>
+                <div class="loader-bar"></div>
+                <div class="loader-bar"></div>
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loading-text">CARREGANDO...</p>
+            <div class="loading-progress">
+                <div class="progress-fill"></div>
+            </div>
+            <span class="loading-percent">0%</span>
+        </div>
+    </div>
 
     <header>
         <div class="nav-bar">
             <a href="#inicio">
-                <img src="../../assets/images/logo.png" alt="Logo do desenvolvedor Eliel">
+                <img src="../../assets/images/logo.png" alt="Logo do desenvolvedor Eliel" loading="lazy">
             </a>
             <nav class="menu">
                 <a href="#sobre">Sobre</a>
@@ -27,7 +43,7 @@
     <main class="container">
         <section id="inicio">
             <div class="avatar">
-                <img src="../../assets/images/avatar.png" alt="Avatar pixel art de Eliel Jonathan">
+                <img src="../../assets/images/avatar.png" alt="Avatar pixel art de Eliel Jonathan" loading="lazy">
             </div>
             <div class="description">
                 <h1><span class="destaque">Olá</span></h1>
@@ -42,7 +58,7 @@
         
         <section id="sobre">
             <div class="sobre-texto">
-                <h2 class="titulo-sobre">Sobre Mim</h2>
+                <h2 class="section-title">Sobre Mim</h2>
                 <p>Opa! Eu sou <strong>Eliel Jonathan</strong>, estudante de 
                     <strong>Análise e Desenvolvimento de Sistemas (ADS)</strong> e curioso nato por tecnologia. 
                     Gosto de colocar a mão na massa, aprender coisas novas e transformar ideias em projetos reais.
@@ -57,33 +73,39 @@
                     </li>
                     <li><i class="fas fa-cog"></i> Back-End e APIs
                         <div class="tech-icons backend-icons">
-                            <i class="fab fa-node-js"></i>
                             <i class="fab fa-python"></i>
                             <i class="fas fa-database"></i>
+                            <i class="fab fa-java"></i>
+                <img src="../../assets/images/Spring.png" alt="Logo de Spring Boot - Framework Java para desenvolvimento backend" class="spring-boot-icon" loading="lazy" />
+                            <img src="../../assets/images/MySQL.png" alt="Logo de MySQL - Banco de dados relacional" class="mysql-icon" loading="lazy" />
                         </div>
                     </li>
                     <li><i class="fas fa-rocket"></i> Resolução de Problemas</li>
                 </ul>
                 <div class="social-links">
-                    <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
+                    <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" rel="noopener noreferrer" aria-label="Acesse meu perfil no LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/Elielbrs" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/Elielbrs" target="_blank" rel="noopener noreferrer" aria-label="Visite meu repositório no GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
-                    <a href="mailto:eliel.silvaa4@gmail.com" target="_blank" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
+                    <a href="mailto:eliel.silvaa4@gmail.com" aria-label="Envie-me um email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
             <div class="icons-img">
-                <img src="../../assets/images/Ícones.png" alt="Ícones de tecnologia">
+                <img src="../../assets/images/Ícones.png" alt="Coleção de ícones demonstrando tecnologias e habilidades do desenvolvedor" loading="lazy">
             </div>
         </section>
 
         <section id="projetos">
-            <h2 class="titulo-sobre">Projetos</h2>
-            <p>Futuros projetos aqui....</p>
+            <h2 class="section-title">Projetos</h2>
+            <div class="projetos-empty">
+                <i class="fas fa-code"></i>
+                <h3>Novos Projetos em Desenvolvimento</h3>
+                <p>No momento, estou focado em construir soluções robustas com Java, Spring Boot e Python. Em breve, os melhores projetos serão listados aqui.</p>
+            </div>
         </section>
     </main>
 
@@ -94,26 +116,34 @@
                 <p>Dev Fullstack | Estudante de ADS</p>
             </div>
             <div class="footer-section">
-                <h4>Redes Sociais</h4>
+                <h3>Redes Sociais</h3>
                 <div class="footer-social">
-                    <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
+                    <a href="https://linkedin.com/in/dev-eliel-silva" target="_blank" rel="noopener noreferrer" aria-label="Acesse meu perfil no LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/Elielbrs" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/Elielbrs" target="_blank" rel="noopener noreferrer" aria-label="Visite meu repositório no GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
-                    <a href="mailto:eliel.silvaa4@gmail.com" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
+                    <a href="mailto:eliel.silvaa4@gmail.com" aria-label="Envie-me um email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
             <div class="footer-section">
-                <h4>Links Rápidos</h4>
-                <ul class="footer-links">
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                </ul>
+                <h3>Entre em Contato</h3>
+                <form id="contatoForm" class="contato-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value=aa82ad61-1dfc-4663-98ba-8a6b4f6d0dd4>
+                    <input type="hidden" name="email_to" value="eliel.jonathan9@gmail.com">
+                    <label for="nome" class="sr-only">Seu nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required aria-required="true" />
+                    <label for="email" class="sr-only">Endereço de email</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required aria-required="true" />
+                    <label for="mensagem" class="sr-only">Sua mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem..." rows="4" required aria-required="true"></textarea>
+                    <button type="submit" class="btn-enviar" aria-label="Enviar formulário de contato">Enviar</button>
+                    <div id="mensagemErro" class="mensagem-erro" role="alert" aria-live="polite"></div>
+                    <div id="mensagemSucesso" class="mensagem-sucesso" role="alert" aria-live="polite"></div>
+                </form>
             </div>
         </div>
         <div class="footer-bottom">
